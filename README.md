@@ -1,4 +1,4 @@
-﻿# Soccer N
+# Soccer N
 
 A 2D football manager game for Windows. Offline career, or an online career with friends (2-8 players).
 
@@ -21,5 +21,7 @@ Everyone must use the **same version** of the game; the lobby refuses a differen
 
 ## Updates
 
-Download the newest zip from Releases and unzip it (over the old folder or somewhere else).
+From version 2026.12.21-d61d236 on, the game updates itself: when a new version is out, the main menu shows
+**Update now**. It downloads the new version, replaces the old game files and restarts. If you have an older
+version, download the latest zip once.
 Saves and settings are kept in `%APPDATA%\Godot\app_userdata\Soccer N`, so they stay.
